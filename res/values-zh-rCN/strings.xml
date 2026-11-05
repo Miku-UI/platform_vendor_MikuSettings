@@ -105,4 +105,12 @@
     <string name="qs_header_image_alpha">透明度设置</string>
     <string name="qs_header_image_load_failed">无法使用这张图片</string>
 
+    <string name="miku_bootanim_settings_title">🖼️ Miku 开机动画自定义</string>
+    <string name="miku_bootanim_more">更多开机动画</string>
+    <string name="miku_bootanim_default_name">默认</string>
+    <string name="miku_bootanim_import">导入开机动画</string>
+    <string name="miku_bootanim_import_not_mba">请选择 .mba 开机动画</string>
+    <string name="miku_bootanim_import_failed">无法导入这个开机动画</string>
+    <string name="miku_bootanim_preview">开机动画预览</string>
+
 </resources>

@@ -28,6 +28,11 @@
             android:title="@string/theme_customization_category"
             android:fragment="com.miku.exsettings.fragments.ThemeSettings" />
 
+         <Preference
+            android:key="boot_animation_settings"
+            android:title="@string/miku_bootanim_settings_title"
+            android:fragment="com.miku.exsettings.fragments.BootAnimationSettings" />
+
          <!-- Smart Pixels -->
          <Preference
             android:key="smart_pixels"

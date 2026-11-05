@@ -109,4 +109,12 @@
     <string name="qs_header_image_pick">Choose from gallery</string>
     <string name="qs_header_image_alpha">Opacity</string>
     <string name="qs_header_image_load_failed">Couldn\'t use this image</string>
+
+    <string name="miku_bootanim_settings_title">🖼️ Miku Boot Animation</string>
+    <string name="miku_bootanim_more">More boot animations</string>
+    <string name="miku_bootanim_default_name">Default</string>
+    <string name="miku_bootanim_import">Import boot animation</string>
+    <string name="miku_bootanim_import_not_mba">Choose a .mba boot animation</string>
+    <string name="miku_bootanim_import_failed">Couldn\'t import this boot animation</string>
+    <string name="miku_bootanim_preview">Boot animation preview</string>
 </resources>

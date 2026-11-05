@@ -91,4 +91,12 @@
   <string name="qs_header_image_pick">ギャラリーから選択</string>
   <string name="qs_header_image_alpha">透明度</string>
   <string name="qs_header_image_load_failed">この画像は使えませんでした</string>
+
+  <string name="miku_bootanim_settings_title">🖼️ Miku ブートアニメーション</string>
+  <string name="miku_bootanim_more">その他のブートアニメーション</string>
+  <string name="miku_bootanim_default_name">デフォルト</string>
+  <string name="miku_bootanim_import">ブートアニメーションを読み込む</string>
+  <string name="miku_bootanim_import_not_mba">.mba ファイルを選んでください</string>
+  <string name="miku_bootanim_import_failed">読み込めませんでした</string>
+  <string name="miku_bootanim_preview">ブートアニメーションのプレビュー</string>
 </resources>

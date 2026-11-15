@@ -15,7 +15,7 @@
 -->
 <PreferenceScreen 
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/miku_settings_title" >
 
          <Preference
@@ -28,10 +28,12 @@
             android:title="@string/theme_customization_category"
             android:fragment="com.miku.exsettings.fragments.ThemeSettings" />
 
+         <!-- Temporarily hidden. -->
          <Preference
             android:key="boot_animation_settings"
             android:title="@string/miku_bootanim_settings_title"
-            android:fragment="com.miku.exsettings.fragments.BootAnimationSettings" />
+            android:fragment="com.miku.exsettings.fragments.BootAnimationSettings"
+            settings:isPreferenceVisible="false" />
 
          <!-- Smart Pixels -->
          <Preference
